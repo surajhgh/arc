@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-gradient-to-br from-primary-50 via-slate-50 to-accent-50 text-slate-900 antialiased;
+}
+
+a {
+  @apply text-primary-700 underline-offset-4 hover:text-primary-900;
+}
+
+button {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2;
+}
+
